@@ -1,0 +1,157 @@
+/*Default properties for the webpage */
+html,body{
+    height: 100vh;
+    width: 100vw;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/*Main or Parent container*/
+.parent-container{
+    width: 100vw;
+    height: 100vh;
+    position: relative;
+    overflow: auto;
+    overflow-x: hidden;
+}
+
+/*Styling for the header image*/
+#header-img{
+    width: 100%;
+    height: 70vh;
+    display: block;
+    margin: 0 auto;
+    object-position: center top;
+}
+
+/*Text for SVG styling*/
+svg{
+    position: absolute;
+    bottom: 40vh;
+    /*Left: 68%;*/
+    transform: translate(10%, 5%);
+    width: 100%;
+    height: auto;
+    pointer-events: none;
+}
+
+/*Text shadow effect for the verse in the header*/
+.verse-text{
+    text-shadow: 0.125em 0.3525em 0.3125em rgb(0, 0, 0);
+}
+
+/*Background color in gradient below the header*/
+.main-background-container-a{ 
+    width: 100%;
+    height: 3vh;
+    position:absolute;
+    border-bottom: 1rem transparent;
+    background-blend-mode:overlay;
+    background: linear-gradient(to right,
+    rgb(43, 102, 132, 0.915),
+    rgb(164, 134, 45),
+    rgba(43, 102, 132, 0.915)
+    ),
+
+
+   linear-gradient(to bottom,
+    rgba(33, 81, 105, 0.315),
+    rgba(63, 152, 196, 0.182),
+    rgba(185, 135, 34, 0.233)    
+);
+
+border:none;
+outline: none;
+}
+
+.main-background-container-b{
+    background-blend-mode:overlay;
+    height: 100vh;
+    width: 100%;
+    border: none;
+    outline: none;
+    background: linear-gradient(to right,
+    rgba(54, 129, 166, 0.915),     /* gold */
+    rgb(185, 135, 34),   /* warm bronze */
+    rgb(185, 135, 34),    /* muted steel blue */
+    rgb(54, 129, 166, 0.915)       /* deep spiritual blue */
+    ),
+    
+    linear-gradient(to top,
+    rgb(54, 129, 166),
+    rgb(54, 129, 166),
+    rgba(185, 135, 34, 0.315)
+    );
+}
+
+/*Text property for "Mission:"*/
+.mission{
+    width: 40vw;
+    height: auto;
+    position:absolute;
+    padding-top: 1%;
+    padding-left: 5%;
+    font-size: 120%;
+    color: rgb(116, 22, 22);
+}
+
+/*Text property for the message of "Mission:"*/
+.mission-message{
+    width: 40vw;
+    height: auto;
+    position: absolute;
+    padding-top: 4%;
+    padding-left: 6%;
+    margin: 0;
+    font-size: 110%;
+    font-family: sans-serif;
+    font-weight: 500;
+    line-height: 2rem;
+    font-style: italic;
+    color: rgb(71, 16, 16);
+    text-shadow: 5px 7px 7px rgb(42, 9, 9);
+}
+
+/*Text property for "Objective:"*/
+.objective{
+    width: 50vw;
+    height: auto;
+    position: absolute;
+    padding-top: 1%;
+    padding-left: 60%;
+    font-size: 120%;
+    color: rgb(116, 22, 22);
+}
+
+/*Wrap container for the objective items to implement grid syntax*/
+.obj-container{
+    list-style: disc;
+    display: grid;
+    padding-left: 60%;
+    padding-top: 2.90%;
+    grid-template-columns: repeat(auto-fit, minmax(3vw, 1fr));
+    gap: 2rem;
+}
+
+/*Text property for each line or item with line height adjustment*/
+.objective-message li{
+    padding-left: 1%;
+    margin: 0;
+    font-size: 110%;
+    font-family: sans-serif;
+    font-weight: 500;
+    font-style: italic;
+    list-style-type: disc;
+    color: rgb(71, 16, 16);
+    text-shadow: 5px 7px 7px rgb(42, 9, 9);
+    line-height: 2rem;
+}
+
+.burger-menu{
+    padding: 0;
+    margin: 0;
+    position: absolute;
+    top: 2rem;
+    left: 2rem;
+}
